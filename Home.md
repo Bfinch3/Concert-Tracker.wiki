@@ -5,3 +5,7 @@ Welcome to the Concert-Tracker wiki!
 We will use Bulma for front end.
 
 Presentation - 10 mins, why we made it, successes and challenges, what we would add if we had more time.  
+Background and color -
+APIs- Andy and Pam
+Front end-
+Back end-
