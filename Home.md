@@ -1,7 +1,8 @@
 Welcome to the Concert-Tracker wiki!
 
 
-![Concert Tracker](https://github.com/Bfinch3/Concert-Tracker/assets/144380049/739a1e5c-2aed-4086-8ba2-89855c3fe606)
+![Concert Tracker](https://github.com/Bfinch3/Concert-Tracker/assets/144380049/7c8e7186-8670-477a-adee-90757faec150)
+
 We will use Bulma for front end.
 
 Presentation - 10 mins, why we made it, successes and challenges, what we would add if we had more time.  
