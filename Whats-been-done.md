@@ -1,5 +1,5 @@
 Pam - researched Bulma
-<hr>
+<br>
 Andy - researched APIs for Ticketmaster
 Kevin- researched API for Google Map
 Billy - Created shared repo
