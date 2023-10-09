@@ -1,6 +1,8 @@
 Pam - researched Bulma
 <br>
 Andy - researched APIs for Ticketmaster
+<br>
 Kevin- researched API for Google Map
-Billy - Created shared repo
+<br>
+Billy - Created shared repo and added base html and JS files
 
