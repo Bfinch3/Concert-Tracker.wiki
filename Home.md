@@ -6,10 +6,10 @@ We will use Bulma for front end.
 
 Presentation - 10 mins, why we made it, successes and challenges, what we would add if we had more time.  
 
-Background and color -
+Background, fonts and color - Pam and Andy
 
 APIs- Andy and Pam
 
-Front end-
+Front end- Pam, Andy
 
-Back end-
+Back end- Kevin, Andy
